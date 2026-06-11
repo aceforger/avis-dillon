@@ -19,9 +19,10 @@ export const book = [
     status: "published",
     statusText: "Available Now",
     themes: ["Short Stories", "Fiction", "Creative Writing", "Literary"],
-    // purchaseLinks: [
-    //   { name: "Amazon", url: "#" }
-    // ]
+    purchaseLinks: [
+      { name: "BARNES & NOBLE", url: "https://www.barnesandnoble.com/w/touch-of-phenomenon-avis-dillon/1102630726" },
+      { name: "AMAZON", url: "https://www.amazon.ae/Touch-Phenomenon-Avis-Dillon/dp/1456873210" },
+    ]
   }
 ]
 

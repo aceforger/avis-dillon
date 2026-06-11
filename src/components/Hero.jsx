@@ -13,7 +13,7 @@ export default function Hero() {
       {/* Background Image */}
       <div className="absolute inset-0">
         <img 
-          src="/images/bg.png" 
+          src="/images/bg.gif" 
           alt="Background" 
           className="w-full h-full object-cover"
         />
